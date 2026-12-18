@@ -1,0 +1,13 @@
+{
+    "Configuration": {
+        "AppId": "<app registration (client) id>",
+        "TenantID": "<tenant id>",
+        "Organization": "<tenant>.onmicrosoft.com",
+        "AppCertificateBase64String": "<base64 pfx>",
+        "AppCertificatePassword": "<pfx password>",
+        "exchangeOnlineIntegration": true,
+        "setManagerOnCreate": true,
+        "updateManagerOnUpdate": true,
+        "deleteAccount": false
+    }
+}

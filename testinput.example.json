@@ -1,0 +1,14 @@
+{
+    "Users": [
+        { "Name": "test.gebruiker1@consultancytest.onmicrosoft.com", "Id": "<Entra object-ID / ExternalDirectoryObjectId>" },
+        { "Name": "test.gebruiker2@consultancytest.onmicrosoft.com", "Id": "<Entra object-ID / ExternalDirectoryObjectId>" }
+    ],
+    "SharedMailboxes": [
+        { "Name": "Test shared mailbox 1", "Id": "<ExternalDirectoryObjectId>" },
+        { "Name": "Test shared mailbox 2", "Id": "<ExternalDirectoryObjectId>" }
+    ],
+    "Groups": [
+        { "Name": "Test distributielijst", "Id": "<Guid>" },
+        { "Name": "Test mail-enabled security group", "Id": "<Guid>" }
+    ]
+}
